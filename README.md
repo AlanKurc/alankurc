@@ -7,7 +7,6 @@
 ![React Native](https://img.shields.io/badge/-React%20native-000?style=flat-square&logo=React)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![PHP](https://img.shields.io/badge/-PHP-474A8A?style=flat-square&logo=php&logoColor=white)
-![macOS](https://img.shields.io/badge/-macOS-000000?style=flat-square&logo=apple&logoColor=white)
 ![Web](https://img.shields.io/badge/-Web-4285F4?style=flat-square&logo=google-chrome&logoColor=white)
 ![Gemini](https://img.shields.io/badge/-Gemini-4992ea?style=flat-square&logo=google-gemini&logoColor=white)
 
@@ -17,7 +16,6 @@
 
 ## Current Projects
 
-- 💻 **[Someone Vision](https://someonevision.com)** - Own software agency
 - 📻 **[Radio Border Retro Musica](https://play.google.com/store/apps/details?id=com.borderetro.radio)** - Mobile App for a radio web streaming
 
 ## Vibe Coded Projects
@@ -28,12 +26,8 @@
 
 - 🎮 **[Memotest](https://memotest-game-beryl.vercel.app/)** - Basic memory game with pure javascript
 
-## GitHub Activity
-
-![GitHub Contribution Graph](https://ghchart.rshah.org/alankurc)
-
 ## Connect
 
 [![Instagram](https://img.shields.io/badge/-@ku_rc-e56969?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/ku_rc)
 [![LinkedIn](https://img.shields.io/badge/-Alan_Kurc-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alan-kurc)
-[![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/alankurc)
+[![cv](https://img.shields.io/badge/-website-181717?style=flat-square&logo=website&logoColor=white)](https://alankurc.art)
