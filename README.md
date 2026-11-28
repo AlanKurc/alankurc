@@ -30,4 +30,5 @@
 
 [![Instagram](https://img.shields.io/badge/-@ku_rc-e56969?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/ku_rc)
 [![LinkedIn](https://img.shields.io/badge/-Alan_Kurc-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alan-kurc)
-[![cv](https://img.shields.io/badge/-website-181717?style=flat-square&logo=website&logoColor=white)](https://alankurc.art)
+[![website](https://img.shields.io/badge/-website-181717?style=flat-square&logo=website&logoColor=white)](https://alankurc.art)
+[![cv](https://img.shields.io/badge/-cv-white?style=flat-square&logo=cv&logoColor=black)](https://cv.alankurc.art)
